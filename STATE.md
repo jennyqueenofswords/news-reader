@@ -125,6 +125,12 @@ By hand anytime: `cd ~/Documents/GitHub/news-reader && ./publish.sh`
 
 ## Log
 
+- **2026-12-04** — 12/3 missed: the CLI login expired again, 28 days after the 11/5
+  re-login, so this will recur about monthly. Backfilled 12/3 (THE LEAK). The studio
+  can now use a long-lived token from `claude setup-token`: `run-shape.sh` reads it
+  from a private file in the studio folder when it's present, and falls back to the
+  normal login when it isn't.
+
 - **2026-11-12** — Measured the whole deck (191 cards). The median line per card
   dropped from 6.1 m to 2.1 m on 2026-06-29, the day the cards went public and the
   statement became required. That was the only prompt change that day. Once prose
