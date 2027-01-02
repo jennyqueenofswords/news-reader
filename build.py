@@ -128,7 +128,7 @@ def clean_statement(stmt, name):
 
 def parse_all():
     records = []
-    for path in sorted(glob.glob(os.path.join(SRC, 'card_2026_*.py'))):
+    for path in sorted(glob.glob(os.path.join(SRC, 'card_[12][0-9][0-9][0-9]_*.py'))):
         fn = os.path.basename(path)
         m = re.match(r'card_(\d{4})_(\d{2})_(\d{2})(_first)?\.py', fn)
         if not m or m.group(4):
